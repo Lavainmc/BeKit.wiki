@@ -4,6 +4,8 @@
 
 【命令列表|Commands List】
 
+/bekitedit --打开编辑界面
+
 /bekit deletekit --删除你在当前世界的套件文件
 
 /bekit loadkit --加载你在当前世界的套件
